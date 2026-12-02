@@ -1,0 +1,80 @@
+/* hero */
+@media (min-width: 768px) {
+  .hero-section {
+    background-attachment: fixed;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-main-img {
+    height: 270px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .floating-players-card {
+    bottom: -16px;
+    left: 12px;
+  }
+}
+
+/* games */
+@media (max-width: 767.98px) {
+  .section-subtitle::before,
+  .section-subtitle::after {
+    width: 32px;
+  }
+
+  .game-arrow-btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  .view-all-games-btn {
+    width: 100%;
+  }
+}
+
+/* what we do */
+@media (max-width: 767.98px) {
+  .service-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
+  }
+
+  .service-title {
+    font-size: 0.95rem;
+  }
+
+  .service-box:hover .corner-tri-tl {
+    top: 10px;
+    left: 10px;
+  }
+
+  .service-box:hover .corner-tri-br {
+    bottom: 10px;
+    right: 10px;
+  }
+}
+
+/* sponser */
+@media (max-width: 767.98px) {
+  .sponsor-box {
+    width: 76px;
+    height: 76px;
+  }
+
+  .marquee-fade {
+    width: 48px;
+  }
+}
+
+/* contact */
+@media (max-width: 767.98px) {
+  .contact-icon-circle {
+    width: 52px;
+    height: 52px;
+    font-size: 1.15rem;
+  }
+}
